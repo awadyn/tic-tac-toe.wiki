@@ -158,3 +158,13 @@ TOOLS: asc, ttt.c
 
          ----> e_union: excited-bit map with 2178 excited bits in total; these bits are the union of all bits excited by games 1-12
          ----> nn_union: neural network with infrastructure supporting all 2178 excited bits 
+
+### SETUP -3-
+         1. run game_1 on asc using e_union and nn_union
+         2. obtain excited-bit map from game_1 (e_1): 
+            - e_1 must be identical to e_union since the excited bits from game_1 are a subset of all excited bits of the 12 games
+         3. obtain neural network from game_1 (nn_1):
+            - the infrastructure of nn_1 must be identical to that of nn_union because the excited bits from game_1 are a subset of all excited bits of 12 games
+            - after this round of online training, nn_1 has modified the weights corresponding to the excited-bits of game_1
+            - save nn_1 as nn_union; nn_union is now trained on game_1
+         4. repeat steps 1-3 for remaining 11 games
