@@ -1,6 +1,6 @@
 # EXPERIMENT -2-
 
-PURPOSE: study the effect of using a single neural network, it being the union of 12 separate neural networks, on 12 tic-tac-toe games
+PURPOSE: obtain a neural network that is the union of 12 separate neural networks, one for each of 12 different tic-tac-toe games; study the effect of using this network on a different 13th tic-tac-toe game
 
 TOOLS: asc, ttt.c
 
