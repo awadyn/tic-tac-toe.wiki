@@ -168,3 +168,55 @@ TOOLS: asc, ttt.c
             - after this round of online training, nn_1 has modified the weights corresponding to the excited-bits of game_1
             - save nn_1 as nn_union; nn_union is now trained on game_1
          4. repeat steps 1-3 for remaining 11 games
+         5. obtain nn_union (union of neural networks trained on games 1-12)
+
+### DATA -3-
+         ./asc --sample=br:400669 e_union nn_union game_1
+          - excited bits: 2178
+          - error rate: 59.118%
+
+        ./asc --sample=br:400669 e_union nn_union game_2
+         - excited bits: 2178
+         - error rate: 58.400%
+
+        ./asc --sample=br:400669 e_union nn_union game_3
+         - excited bits: 2178
+         - error rate: 60.400%
+
+        ./asc --sample=br:400669 e_union nn_union game_4
+         - excited bits: 2178
+         - error rate: 60.000%
+
+        ./asc --sample=br:400669 e_union nn_union game_5
+         - excited bits: 2178
+         - error rate: 55.511%
+
+        ./asc --sample=br:400669 e_union nn_union game_6
+         - excited bits: 2178
+         - error rate: 47.992%
+
+        ./asc --sample=br:400669 e_union nn_union game_7
+         - excited bits: 2178
+         - error rate: 60.241%
+
+        ./asc --sample=br:400669 e_union nn_union game_8
+         - excited bits: 2178
+         - error rate: 45.582%
+
+        ./asc --sample=br:400669 e_union nn_union game_9
+         - excited bits: 2178
+         - error rate: 59.639%
+
+        ./asc --sample=br:400669 e_union nn_union game_10
+         - excited bits: 2178
+         - error rate: 55.800%
+
+        ./asc --sample=br:400669 e_union nn_union game_11
+         - excited bits: 2178
+         - error rate: 58.600%
+
+        ./asc --sample=br:400669 e_union nn_union game_12
+         - excited bits: 2178
+         - error rate: 41.968%
+
+         ----> nn_union: neural network trained on all 12 games
