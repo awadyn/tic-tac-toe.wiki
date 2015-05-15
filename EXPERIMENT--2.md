@@ -107,3 +107,54 @@ TOOLS: asc, ttt.c
         7. repeat steps 4-6 for remaining 10 games
         8. obtain e_union (union of excited-bit maps of all games) and nn_union (union of neural network infrastructures of all games)
 
+### DATA -2-
+         ./asc --sample=br:400669 game_1
+          - excited bits: 1524
+          - error rate: 98.196%
+
+        ./asc --sample=br:400669 e_union nn_union game_2
+         - excited bits: 1780
+         - error rate: 86.400%
+
+        ./asc --sample=br:400669 e_union nn_union game_3
+         - excited bits: 1968
+         - error rate: 75.000%
+
+        ./asc --sample=br:400669 e_union nn_union game_4
+         - excited bits: 2002
+         - error rate: 73.000%
+
+        ./asc --sample=br:400669 e_union nn_union game_5
+         - excited bits: 2004
+         - error rate: 77.555%
+
+        ./asc --sample=br:400669 e_union nn_union game_6
+         - excited bits: 2037
+         - error rate: 68.072%
+
+        ./asc --sample=br:400669 e_union nn_union game_7
+         - excited bits: 2037
+         - error rate: 61.446%
+
+        ./asc --sample=br:400669 e_union nn_union game_8
+         - excited bits: 2037
+         - error rate: 44.980%
+
+        ./asc --sample=br:400669 e_union nn_union game_9
+         - excited bits: 2037
+         - error rate: 59.438%
+
+        ./asc --sample=br:400669 e_union nn_union game_10
+         - excited bits: 2171
+         - error rate: 87.800%
+
+        ./asc --sample=br:400669 e_union nn_union game_11
+         - excited bits: 2174
+         - error rate: 74.000%
+
+        ./asc --sample=br:400669 e_union nn_union game_12
+         - excited bits: 2178
+         - error rate: 64.859%
+
+         ----> e_union: excited-bit map with 2178 excited bits in total; these bits are the union of all bits excited by games 1-12
+         ----> nn_union: neural network with infrastructure supporting all 2178 excited bits 
