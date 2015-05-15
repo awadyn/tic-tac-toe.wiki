@@ -220,3 +220,16 @@ TOOLS: asc, ttt.c
          - error rate: 41.968%
 
          ----> nn_union: neural network trained on all 12 games
+
+### SETUP -4-
+         1. create tic-tac-toe game_13 having a random set of inputs by the user
+         2. run game_13 on asc using e_union and nn_union 
+         3. record results
+
+### RESULTS -4-
+         ./asc --sample=br:400669 e_union nn_union game_13
+          - excited bits: 2178
+          - error rate: 60.078%
+
+          ----> nn_union was able to correctly predict the state of game_13 at several instances by using the training it has on games 1-12
+         
