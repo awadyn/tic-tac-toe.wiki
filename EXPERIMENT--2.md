@@ -96,3 +96,14 @@ TOOLS: asc, ttt.c
         ./asc --sample=br:400669 game_12.* game_12
          - excited bits: 1663
          - error rate: 43.976%
+
+### SETUP -2-
+        1. run tic-tac-toe game_1 on asc
+        2. obtain excited-bit map and neural network from game_1 (e_1 and nn_1)
+        3. save excited-bit map e_1 as e_union; save neural network nn_1 as nn_union
+        4. run tic-tac-toe game_2 on asc using e_union and nn_union
+        5. obtain excited-bit map and neural network for game_2 (e_2 represents the union of excited bit maps from game_1 and game_2 separately; nn_2 represents the union of neural network infrastructures from game_1 and game_2 separately)
+        6. save excited-bit map e_2 as e_union; save neural network nn_2 as nn_union
+        7. repeat steps 4-6 for remaining 10 games
+        8. obtain e_union (union of excited-bit maps of all games) and nn_union (union of neural network infrastructures of all games)
+
